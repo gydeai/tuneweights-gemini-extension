@@ -1,0 +1,11 @@
+{
+  "name": "tuneweights",
+  "version": "0.7.0",
+  "description": "Fine-tune Qwen3, Llama or Gemma on your data with LoRA: check the dataset, train, compare with the base model, download or deploy the adapter.",
+  "mcpServers": {
+    "tuneweights": {
+      "command": "uvx",
+      "args": ["--from", "tuneweights[portweights]>=0.7.0", "tuneweights", "mcp"]
+    }
+  }
+}
